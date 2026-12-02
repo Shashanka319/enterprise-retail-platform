@@ -1,0 +1,25 @@
+# Java / Maven / Gradle
+target/
+build/
+.gradle/
+*.jar
+*.war
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+
+# React / Node
+node_modules/
+dist/
+.env
+.env.local
+
+# Logs & OS
+*.log
+.DS_Store
+Thumbs.db
